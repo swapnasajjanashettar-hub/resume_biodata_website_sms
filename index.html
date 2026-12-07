@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio with resume and bio-data pages.">
+  <title>My Profile | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">My<span>Profile</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</p>
+        <h1>Hello, I'm <span>Swapna.M.Sajjanashettar</span></h1>
+        <p class="lead">A student interested in technology, learning and building useful projects.</p>
+        <div class="button-row">
+          <a class="button" href="resume.html">View Resume</a>
+          <a class="button button-outline" href="biodata.html">View Bio-data</a>
+        </div>
+      </div>
+      <div class="profile-art" aria-label="Profile initials illustration">
+        <div class="avatar">
+        <img src="profile.jpeg" alt="My Profile Photo">
+        </div>
+        <p>Swapna.M.Sajjanashettar</p>
+        <small>Student</small>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">ABOUT THIS WEBSITE</p>
+        <h2>One place for my profile</h2>
+      </div>
+      <div class="card-grid">
+        <article class="info-card"><div class="card-icon">▤</div><h3>Resume</h3><p>Education, skills, projects and achievements presented in a professional format.</p><a href="resume.html" class="text-link">Explore resume →</a></article>
+        <article class="info-card"><div class="card-icon">♙</div><h3>Bio-data</h3><p>A brief personal and educational profile with relevant background details.</p><a href="biodata.html" class="text-link">Explore bio-data →</a></article>
+        <article class="info-card"><div class="card-icon">✉</div><h3>Contact</h3><p>Find the sample contact section and replace it with details you choose to share.</p><a href="contact.html" class="text-link">Contact page →</a></article>
+      </div>
+    </section>
+  </main>
+  <footer><p>© <span id="year"></span> Swapna.M.Sajjanashettar. Personal portfolio website.</p></footer>
+</body>
+</html>
